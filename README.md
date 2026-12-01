@@ -2,7 +2,7 @@
 
 Analysis and dashboards showing how fast a B2B sales team responds to new leads, whether a lead-routing change helped, how response speed affects revenue, and where CRM revenue and Finance's invoices disagree. **Synthetic data, portfolio project.**
 
-**Links:** [Live dashboard](link) · [Case study (PDF)](link) · [Video walkthrough](link)
+**Links:** [Live dashboard](https://datastudio.google.com/s/iNerAAYtZGA) · [Case study (PDF)](link) · [Video walkthrough](link)
 
 ![Response Time & SLA dashboard](screenshots/looker-response-time-sla.png)
 
