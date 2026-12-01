@@ -1,0 +1,266 @@
+deal_id,lead_id,company,segment,source,owner,created_date,stage,close_date,amount_usd,response_bucket
+D-0001,L-00001,Bayview Residential,Property Management,Website demo request,Lena Novak,2026-01-15,Closed won,2026-03-11,13700,1-24 hours
+D-0002,L-00002,Gulfshore Realty,Brokerage,Paid search,Maya Chen,2026-01-07,Closed won,2026-03-22,19800,< 1 hour
+D-0003,L-00009,Lakeside Real Estate,Multifamily Owner,Trade show,Priya Nair,2026-01-11,Closed lost,2026-03-04,113700,< 1 hour
+D-0004,L-00016,Westgate Properties,Commercial Real Estate,Trade show,Daniel Ortiz,2026-01-11,Closed lost,2026-03-22,142800,1-24 hours
+D-0005,L-00017,Highland Real Estate,Brokerage,Partner referral,Daniel Ortiz,2026-01-16,Closed lost,2026-02-08,13200,1-24 hours
+D-0006,L-00018,Bayview Commercial,Property Management,Trade show,Daniel Ortiz,2026-01-17,Closed lost,2026-02-26,46300,1-24 hours
+D-0007,L-00019,Coral Homes,Property Management,Partner referral,Daniel Ortiz,2026-01-09,Closed won,2026-03-04,16800,1-24 hours
+D-0008,L-00023,Palmetto Properties,Property Management,Partner referral,Lena Novak,2026-01-09,Closed lost,2026-02-11,35400,1-24 hours
+D-0009,L-00028,Cypress Apartments,Multifamily Owner,Paid search,Jordan Lee,2026-01-14,Closed lost,2026-02-23,111700,> 24 hours
+D-0010,L-00036,Stonebridge Commercial,Property Management,Website demo request,Lena Novak,2026-01-22,Closed lost,2026-04-06,13300,< 1 hour
+D-0011,L-00038,Stonebridge Property Management,Brokerage,Paid search,Sam Becker,2026-01-15,Closed lost,2026-02-20,9600,1-24 hours
+D-0012,L-00046,Stonebridge Living,Property Management,Paid search,Priya Nair,2026-01-18,Closed lost,2026-03-20,43200,> 24 hours
+D-0013,L-00052,Magnolia Property Management,Commercial Real Estate,Inbound email,Jordan Lee,2026-01-18,Closed lost,2026-03-05,40400,1-24 hours
+D-0014,L-00066,Stonebridge Homes,Multifamily Owner,Paid search,Maya Chen,2026-01-23,Closed won,2026-02-23,52300,< 1 hour
+D-0015,L-00072,Summit Living,Property Management,Inbound email,Lena Novak,2026-01-27,Closed lost,2026-04-09,37000,1-24 hours
+D-0016,L-00079,Magnolia Homes,Property Management,Website demo request,Maya Chen,2026-02-01,Closed lost,2026-03-22,31800,< 1 hour
+D-0017,L-00082,Highland Realty,Multifamily Owner,Paid search,Lena Novak,2026-01-25,Closed won,2026-03-13,42200,< 1 hour
+D-0018,L-00086,Cypress Commercial,Property Management,Inbound email,Daniel Ortiz,2026-02-01,Closed won,2026-03-16,22300,< 1 hour
+D-0019,L-00105,Highland Living,Multifamily Owner,Inbound email,Daniel Ortiz,2026-01-31,Closed won,2026-03-08,32500,< 1 hour
+D-0020,L-00121,Summit Real Estate,Multifamily Owner,Website demo request,Jordan Lee,2026-02-06,Closed lost,2026-03-18,51200,1-24 hours
+D-0021,L-00128,Oakridge Homes,Brokerage,Website demo request,Lena Novak,2026-02-11,Closed won,2026-03-21,26100,< 1 hour
+D-0022,L-00130,Gulfshore Property Management,Property Management,Paid search,Priya Nair,2026-02-15,Closed lost,2026-04-13,31600,1-24 hours
+D-0023,L-00147,Riverstone Properties,Brokerage,Trade show,Sam Becker,2026-02-21,Closed lost,2026-03-15,10400,1-24 hours
+D-0024,L-00159,Palmetto Properties,Brokerage,Inbound email,Lena Novak,2026-02-23,Closed won,2026-04-30,27000,< 1 hour
+D-0025,L-00161,Oakridge Properties,Multifamily Owner,Website demo request,Jordan Lee,2026-02-17,Closed won,2026-04-23,38900,1-24 hours
+D-0026,L-00172,Riverstone Realty Group,Property Management,Inbound email,Maya Chen,2026-02-20,Closed lost,2026-03-22,16100,< 1 hour
+D-0027,L-00173,Harbor Point Commercial,Multifamily Owner,Website demo request,Daniel Ortiz,2026-02-27,Closed lost,2026-05-09,79800,1-24 hours
+D-0028,L-00195,Westgate Residential,Multifamily Owner,Partner referral,Maya Chen,2026-02-27,Closed lost,2026-04-05,94800,1-24 hours
+D-0029,L-00196,Pinecrest Realty Group,Brokerage,Website demo request,Sam Becker,2026-02-26,Closed lost,2026-04-12,9700,< 1 hour
+D-0030,L-00197,Gulfshore Realty,Property Management,Paid search,Daniel Ortiz,2026-03-02,Closed won,2026-04-21,20700,< 1 hour
+D-0031,L-00198,Harbor Point Homes,Multifamily Owner,Website demo request,Priya Nair,2026-03-03,Closed won,2026-05-08,76000,1-24 hours
+D-0032,L-00203,Palmetto Realty Group,Commercial Real Estate,Inbound email,Priya Nair,2026-02-26,Closed lost,2026-03-31,107000,1-24 hours
+D-0033,L-00216,Westgate Living,Multifamily Owner,Website demo request,Sam Becker,2026-03-06,Closed lost,2026-04-01,62700,1-24 hours
+D-0034,L-00217,Riverstone Realty,Multifamily Owner,Website demo request,Daniel Ortiz,2026-02-28,Closed lost,2026-04-30,55900,< 1 hour
+D-0035,L-00229,Bayview Residential,Multifamily Owner,Website demo request,Jordan Lee,2026-03-08,Closed lost,2026-05-07,52000,1-24 hours
+D-0036,L-00235,Westgate Property Management,Commercial Real Estate,Partner referral,Maya Chen,2026-03-11,Closed lost,2026-04-11,88400,1-24 hours
+D-0037,L-00238,Cypress Property Management,Brokerage,Trade show,Maya Chen,2026-03-06,Closed won,2026-04-22,30400,< 1 hour
+D-0038,L-00254,Bayview Living,Multifamily Owner,Website demo request,Priya Nair,2026-03-15,Closed lost,2026-05-29,45700,1-24 hours
+D-0039,L-00263,Bayview Estates,Brokerage,Paid search,Jordan Lee,2026-03-15,Closed lost,2026-04-18,29100,1-24 hours
+D-0040,L-00264,Oakridge Properties,Property Management,Website demo request,Maya Chen,2026-03-13,Closed lost,2026-04-24,33500,< 1 hour
+D-0041,L-00271,Bayview Homes,Brokerage,Website demo request,Sam Becker,2026-03-16,Closed lost,2026-05-10,24700,> 24 hours
+D-0042,L-00273,Lakeside Living,Property Management,Trade show,Lena Novak,2026-03-19,Closed lost,2026-04-24,19000,< 1 hour
+D-0043,L-00277,Lakeside Real Estate,Commercial Real Estate,Partner referral,Daniel Ortiz,2026-03-18,Closed lost,2026-04-14,133100,1-24 hours
+D-0044,L-00280,Riverstone Residential,Brokerage,Trade show,Lena Novak,2026-03-21,Closed lost,2026-04-24,35200,1-24 hours
+D-0045,L-00281,Lakeside Estates,Brokerage,Trade show,Lena Novak,2026-03-20,Closed won,2026-05-06,9300,1-24 hours
+D-0046,L-00292,Summit Residential,Property Management,Website demo request,Priya Nair,2026-03-25,Closed won,2026-05-06,33700,1-24 hours
+D-0047,L-00293,Pinecrest Apartments,Brokerage,Website demo request,Priya Nair,2026-03-21,Closed won,2026-04-30,8200,< 1 hour
+D-0048,L-00307,Stonebridge Residential,Brokerage,Website demo request,Jordan Lee,2026-03-28,Closed lost,2026-06-05,33900,1-24 hours
+D-0049,L-00309,Stonebridge Homes,Brokerage,Website demo request,Priya Nair,2026-03-25,Closed lost,2026-05-09,30300,< 1 hour
+D-0050,L-00316,Riverstone Real Estate,Brokerage,Inbound email,Sam Becker,2026-04-02,Closed lost,2026-06-05,16200,1-24 hours
+D-0051,L-00321,Stonebridge Living,Commercial Real Estate,Inbound email,Priya Nair,2026-03-25,Closed won,2026-05-06,105900,< 1 hour
+D-0052,L-00332,Palmetto Apartments,Property Management,Website demo request,Maya Chen,2026-04-04,Closed lost,2026-06-07,12500,< 1 hour
+D-0053,L-00335,Harbor Point Property Management,Property Management,Website demo request,Jordan Lee,2026-04-01,Closed lost,2026-04-29,29600,1-24 hours
+D-0054,L-00337,Magnolia Commercial,Multifamily Owner,Website demo request,Sam Becker,2026-04-04,Closed lost,2026-06-10,62400,1-24 hours
+D-0055,L-00346,Oakridge Apartments,Property Management,Website demo request,Maya Chen,2026-04-07,Closed lost,2026-06-16,36200,< 1 hour
+D-0056,L-00348,Lakeside Real Estate,Brokerage,Paid search,Lena Novak,2026-04-06,Closed lost,2026-05-06,29500,1-24 hours
+D-0057,L-00352,Bayview Estates,Property Management,Website demo request,Daniel Ortiz,2026-04-08,Closed lost,2026-05-29,23300,< 1 hour
+D-0058,L-00357,Stonebridge Commercial,Commercial Real Estate,Partner referral,Daniel Ortiz,2026-04-05,Closed lost,2026-05-17,82000,1-24 hours
+D-0059,L-00359,Cypress Estates,Property Management,Trade show,Daniel Ortiz,2026-04-05,Closed lost,2026-05-28,47800,1-24 hours
+D-0060,L-00360,Oakridge Realty Group,Multifamily Owner,Paid search,Lena Novak,2026-04-11,Closed lost,2026-05-04,65600,< 1 hour
+D-0061,L-00362,Magnolia Real Estate,Brokerage,Inbound email,Maya Chen,2026-04-10,Closed won,2026-06-16,20900,1-24 hours
+D-0062,L-00364,Sunbelt Homes,Brokerage,Paid search,Lena Novak,2026-04-12,Closed lost,2026-05-15,12300,1-24 hours
+D-0063,L-00369,Coral Homes,Property Management,Trade show,Sam Becker,2026-04-12,Closed lost,2026-05-17,42000,1-24 hours
+D-0064,L-00371,Coral Commercial,Property Management,Trade show,Jordan Lee,2026-04-11,Closed lost,2026-05-11,42200,1-24 hours
+D-0065,L-00374,Lakeside Apartments,Brokerage,Website demo request,Jordan Lee,2026-04-10,Closed won,2026-06-24,13300,1-24 hours
+D-0066,L-00378,Highland Property Management,Property Management,Inbound email,Priya Nair,2026-04-12,Closed lost,2026-06-04,33600,1-24 hours
+D-0067,L-00382,Lakeside Residential,Property Management,Website demo request,Jordan Lee,2026-04-14,Closed lost,2026-06-03,43400,1-24 hours
+D-0068,L-00383,Sunbelt Homes,Brokerage,Paid search,Jordan Lee,2026-04-15,Closed won,2026-06-08,26200,1-24 hours
+D-0069,L-00385,Pinecrest Properties,Property Management,Partner referral,Daniel Ortiz,2026-04-11,Closed won,2026-06-02,41100,1-24 hours
+D-0070,L-00390,Stonebridge Commercial,Commercial Real Estate,Website demo request,Maya Chen,2026-04-19,Closed lost,2026-06-18,117700,< 1 hour
+D-0071,L-00394,Cypress Estates,Brokerage,Trade show,Sam Becker,2026-04-17,Closed lost,2026-06-26,26600,1-24 hours
+D-0072,L-00396,Harbor Point Property Management,Property Management,Website demo request,Sam Becker,2026-04-18,Closed lost,2026-05-26,46800,1-24 hours
+D-0073,L-00399,Highland Partners,Property Management,Paid search,Priya Nair,2026-04-16,Closed lost,2026-05-14,17500,1-24 hours
+D-0074,L-00411,Bayview Properties,Property Management,Trade show,Maya Chen,2026-04-19,Closed lost,2026-06-23,20000,< 1 hour
+D-0075,L-00413,Coral Realty,Multifamily Owner,Website demo request,Maya Chen,2026-04-20,Closed won,2026-06-04,110000,< 1 hour
+D-0076,L-00416,Bayview Apartments,Multifamily Owner,Inbound email,Jordan Lee,2026-04-22,Closed lost,2026-07-04,40500,1-24 hours
+D-0077,L-00420,Oakridge Realty Group,Property Management,Website demo request,Sam Becker,2026-04-18,Closed won,2026-06-16,41900,1-24 hours
+D-0078,L-00423,Sunbelt Commercial,Property Management,Inbound email,Lena Novak,2026-04-25,Closed won,2026-05-28,20300,1-24 hours
+D-0079,L-00424,Sunbelt Apartments,Brokerage,Paid search,Jordan Lee,2026-04-26,Closed won,2026-05-28,15700,1-24 hours
+D-0080,L-00425,Summit Property Management,Brokerage,Inbound email,Jordan Lee,2026-04-25,Closed won,2026-05-26,24300,1-24 hours
+D-0081,L-00426,Lakeside Property Management,Property Management,Website demo request,Priya Nair,2026-04-25,Closed won,2026-05-22,45700,> 24 hours
+D-0082,L-00432,Bayview Properties,Property Management,Paid search,Maya Chen,2026-04-26,Closed lost,2026-06-30,22600,< 1 hour
+D-0083,L-00434,Gulfshore Estates,Property Management,Paid search,Lena Novak,2026-04-30,Closed won,2026-05-23,35900,1-24 hours
+D-0084,L-00439,Gulfshore Commercial,Brokerage,Inbound email,Lena Novak,2026-04-28,Closed lost,2026-06-24,23900,< 1 hour
+D-0085,L-00457,Palmetto Estates,Commercial Real Estate,Trade show,Priya Nair,2026-05-01,Closed lost,2026-05-29,67500,< 1 hour
+D-0086,L-00460,Sunbelt Property Management,Brokerage,Trade show,Maya Chen,2026-05-08,Closed won,2026-07-13,8100,1-24 hours
+D-0087,L-00464,Lakeside Realty,Brokerage,Partner referral,Lena Novak,2026-05-04,Closed lost,2026-06-05,19100,1-24 hours
+D-0088,L-00466,Summit Estates,Brokerage,Inbound email,Sam Becker,2026-05-03,Closed won,2026-07-05,24300,< 1 hour
+D-0089,L-00474,Sunbelt Apartments,Multifamily Owner,Partner referral,Lena Novak,2026-05-08,Closed lost,2026-07-07,95100,1-24 hours
+D-0090,L-00479,Cypress Properties,Multifamily Owner,Partner referral,Priya Nair,2026-05-10,Closed lost,2026-06-30,90800,1-24 hours
+D-0091,L-00480,Oakridge Estates,Commercial Real Estate,Paid search,Priya Nair,2026-05-06,Closed lost,2026-07-20,47300,< 1 hour
+D-0092,L-00491,Summit Properties,Commercial Real Estate,Inbound email,Lena Novak,2026-05-14,Closed lost,2026-07-02,141400,1-24 hours
+D-0093,L-00496,Gulfshore Estates,Commercial Real Estate,Website demo request,Daniel Ortiz,2026-05-10,Closed lost,2026-06-06,74100,1-24 hours
+D-0094,L-00501,Pinecrest Homes,Property Management,Paid search,Lena Novak,2026-05-10,Closed won,2026-06-08,33200,< 1 hour
+D-0095,L-00509,Harbor Point Properties,Commercial Real Estate,Paid search,Daniel Ortiz,2026-05-13,Closed lost,2026-07-13,62500,1-24 hours
+D-0096,L-00523,Gulfshore Apartments,Brokerage,Inbound email,Maya Chen,2026-05-18,Closed lost,2026-06-10,22200,1-24 hours
+D-0097,L-00530,Stonebridge Commercial,Brokerage,Partner referral,Priya Nair,2026-05-19,Closed lost,2026-06-16,21900,< 1 hour
+D-0098,L-00533,Palmetto Realty,Property Management,Website demo request,Maya Chen,2026-05-24,Closed lost,2026-07-01,31900,< 1 hour
+D-0099,L-00540,Gulfshore Property Management,Brokerage,Inbound email,Daniel Ortiz,2026-05-20,Closed won,2026-07-03,17800,< 1 hour
+D-0100,L-00544,Highland Realty Group,Brokerage,Trade show,Jordan Lee,2026-05-27,Closed lost,2026-08-08,19500,1-24 hours
+D-0101,L-00546,Gulfshore Properties,Property Management,Inbound email,Priya Nair,2026-05-24,Closed lost,2026-07-21,12100,< 1 hour
+D-0102,L-00548,Riverstone Partners,Multifamily Owner,Paid search,Priya Nair,2026-05-27,Closed lost,2026-06-21,55100,> 24 hours
+D-0103,L-00552,Coral Living,Brokerage,Inbound email,Maya Chen,2026-05-23,Closed won,2026-06-26,31600,< 1 hour
+D-0104,L-00555,Coral Realty,Property Management,Trade show,Priya Nair,2026-06-01,Closed lost,2026-06-26,20200,1-24 hours
+D-0105,L-00556,Oakridge Realty Group,Commercial Real Estate,Paid search,Daniel Ortiz,2026-05-29,Closed lost,2026-07-27,52600,1-24 hours
+D-0106,L-00559,Sunbelt Homes,Property Management,Website demo request,Lena Novak,2026-05-31,Closed lost,2026-07-23,12500,< 1 hour
+D-0107,L-00563,Sunbelt Property Management,Brokerage,Paid search,Sam Becker,2026-05-31,Closed lost,2026-07-01,31600,1-24 hours
+D-0108,L-00574,Stonebridge Residential,Brokerage,Paid search,Sam Becker,2026-06-06,Closed won,2026-07-19,9000,< 1 hour
+D-0109,L-00580,Bayview Realty Group,Brokerage,Website demo request,Jordan Lee,2026-06-06,Closed lost,2026-08-09,19400,1-24 hours
+D-0110,L-00587,Sunbelt Living,Property Management,Website demo request,Daniel Ortiz,2026-06-03,Closed lost,2026-08-11,15200,1-24 hours
+D-0111,L-00594,Coral Estates,Brokerage,Trade show,Priya Nair,2026-06-06,Closed lost,2026-07-16,17100,< 1 hour
+D-0112,L-00595,Oakridge Partners,Commercial Real Estate,Paid search,Priya Nair,2026-06-07,Closed won,2026-08-21,119700,< 1 hour
+D-0113,L-00596,Bayview Property Management,Brokerage,Website demo request,Sam Becker,2026-06-07,Closed won,2026-07-29,15700,< 1 hour
+D-0114,L-00597,Highland Realty,Multifamily Owner,Website demo request,Daniel Ortiz,2026-06-09,Closed won,2026-07-23,82200,< 1 hour
+D-0115,L-00606,Lakeside Estates,Property Management,Trade show,Lena Novak,2026-06-13,Closed lost,2026-08-04,23900,1-24 hours
+D-0116,L-00608,Harbor Point Partners,Property Management,Website demo request,Maya Chen,2026-06-06,Closed lost,2026-07-09,18300,1-24 hours
+D-0117,L-00610,Summit Real Estate,Property Management,Paid search,Priya Nair,2026-06-12,Closed lost,2026-07-30,36100,< 1 hour
+D-0118,L-00615,Gulfshore Residential,Brokerage,Partner referral,Lena Novak,2026-06-19,Closed lost,2026-08-19,10100,1-24 hours
+D-0119,L-00618,Harbor Point Real Estate,Property Management,Inbound email,Lena Novak,2026-06-15,Closed lost,2026-08-26,21500,< 1 hour
+D-0120,L-00627,Highland Realty,Property Management,Website demo request,Lena Novak,2026-06-20,Closed lost,2026-08-24,47300,1-24 hours
+D-0121,L-00629,Harbor Point Residential,Property Management,Partner referral,Maya Chen,2026-06-20,Closed lost,2026-08-21,31200,1-24 hours
+D-0122,L-00630,Oakridge Residential,Multifamily Owner,Partner referral,Priya Nair,2026-06-15,Closed lost,2026-08-12,47600,1-24 hours
+D-0123,L-00631,Riverstone Partners,Multifamily Owner,Website demo request,Jordan Lee,2026-06-14,Closed won,2026-07-17,100200,< 1 hour
+D-0124,L-00638,Sunbelt Real Estate,Brokerage,Inbound email,Maya Chen,2026-06-13,Closed lost,2026-08-15,21900,> 24 hours
+D-0125,L-00641,Sunbelt Living,Property Management,Paid search,Daniel Ortiz,2026-06-19,Closed lost,2026-08-25,12100,< 1 hour
+D-0126,L-00645,Westgate Real Estate,Multifamily Owner,Paid search,Daniel Ortiz,2026-06-23,Closed lost,2026-07-20,47200,1-24 hours
+D-0127,L-00650,Summit Realty Group,Property Management,Website demo request,Priya Nair,2026-06-23,Closed lost,2026-07-28,39400,1-24 hours
+D-0128,L-00651,Highland Apartments,Property Management,Website demo request,Daniel Ortiz,2026-06-20,Closed won,2026-08-21,18300,< 1 hour
+D-0129,L-00655,Cypress Estates,Commercial Real Estate,Paid search,Daniel Ortiz,2026-06-27,Closed lost,2026-08-20,129700,> 24 hours
+D-0130,L-00656,Harbor Point Real Estate,Multifamily Owner,Website demo request,Sam Becker,2026-06-28,Closed lost,2026-08-06,63900,< 1 hour
+D-0131,L-00673,Magnolia Realty,Multifamily Owner,Paid search,Maya Chen,2026-07-01,Closed won,2026-09-07,49600,1-24 hours
+D-0132,L-00675,Bayview Real Estate,Multifamily Owner,Website demo request,Sam Becker,2026-06-28,Closed lost,2026-08-12,57800,1-24 hours
+D-0133,L-00677,Summit Realty,Property Management,Partner referral,Maya Chen,2026-06-26,Closed lost,2026-07-28,32300,1-24 hours
+D-0134,L-00679,Westgate Living,Multifamily Owner,Inbound email,Sam Becker,2026-06-26,Closed won,2026-07-26,68000,1-24 hours
+D-0135,L-00680,Gulfshore Living,Brokerage,Website demo request,Daniel Ortiz,2026-07-01,Closed lost,2026-08-13,17500,1-24 hours
+D-0136,L-00682,Pinecrest Apartments,Commercial Real Estate,Paid search,Maya Chen,2026-06-29,Closed lost,2026-09-06,133100,1-24 hours
+D-0137,L-00688,Palmetto Realty,Multifamily Owner,Inbound email,Priya Nair,2026-07-01,Closed lost,2026-09-14,69100,1-24 hours
+D-0138,L-00689,Pinecrest Commercial,Brokerage,Paid search,Maya Chen,2026-07-08,Closed won,2026-09-16,30600,1-24 hours
+D-0139,L-00699,Stonebridge Property Management,Commercial Real Estate,Website demo request,Daniel Ortiz,2026-07-08,Closed won,2026-08-08,135400,< 1 hour
+D-0140,L-00703,Bayview Living,Property Management,Website demo request,Jordan Lee,2026-07-05,Closed lost,2026-07-31,37600,< 1 hour
+D-0141,L-00709,Stonebridge Realty Group,Brokerage,Paid search,Lena Novak,2026-07-11,Closed won,2026-08-25,19500,< 1 hour
+D-0142,L-00710,Gulfshore Estates,Brokerage,Trade show,Daniel Ortiz,2026-07-08,Closed lost,2026-08-26,15000,1-24 hours
+D-0143,L-00715,Gulfshore Estates,Brokerage,Paid search,Priya Nair,2026-07-07,Closed won,2026-08-01,13600,< 1 hour
+D-0144,L-00718,Sunbelt Estates,Brokerage,Partner referral,Daniel Ortiz,2026-07-15,Closed won,2026-09-28,35400,< 1 hour
+D-0145,L-00720,Palmetto Residential,Property Management,Paid search,Jordan Lee,2026-07-13,Closed lost,2026-09-26,41600,1-24 hours
+D-0146,L-00722,Westgate Real Estate,Property Management,Website demo request,Sam Becker,2026-07-13,Closed won,2026-08-30,15500,< 1 hour
+D-0147,L-00726,Bayview Property Management,Multifamily Owner,Website demo request,Priya Nair,2026-07-09,Closed lost,2026-08-20,107900,< 1 hour
+D-0148,L-00727,Sunbelt Estates,Property Management,Paid search,Maya Chen,2026-07-16,Closed won,2026-09-08,35000,< 1 hour
+D-0149,L-00731,Palmetto Living,Multifamily Owner,Partner referral,Sam Becker,2026-07-18,Closed lost,2026-09-15,68000,1-24 hours
+D-0150,L-00733,Bayview Realty Group,Brokerage,Trade show,Jordan Lee,2026-07-18,Closed lost,2026-08-22,19600,1-24 hours
+D-0151,L-00736,Harbor Point Commercial,Brokerage,Partner referral,Priya Nair,2026-07-13,Closed lost,2026-08-21,28200,< 1 hour
+D-0152,L-00741,Palmetto Partners,Multifamily Owner,Inbound email,Jordan Lee,2026-07-16,Closed won,2026-08-20,116200,1-24 hours
+D-0153,L-00744,Palmetto Apartments,Commercial Real Estate,Website demo request,Jordan Lee,2026-07-24,Closed lost,2026-09-11,84500,1-24 hours
+D-0154,L-00746,Harbor Point Estates,Brokerage,Trade show,Priya Nair,2026-07-16,Closed lost,2026-08-11,29800,1-24 hours
+D-0155,L-00752,Magnolia Real Estate,Commercial Real Estate,Website demo request,Priya Nair,2026-07-24,Closed lost,2026-09-07,80900,< 1 hour
+D-0156,L-00756,Westgate Estates,Multifamily Owner,Website demo request,Jordan Lee,2026-07-23,Closed won,2026-08-20,102000,1-24 hours
+D-0157,L-00757,Stonebridge Estates,Commercial Real Estate,Inbound email,Daniel Ortiz,2026-07-25,Closed lost,2026-08-16,114500,1-24 hours
+D-0158,L-00758,Westgate Living,Property Management,Inbound email,Maya Chen,2026-07-18,Closed lost,2026-08-23,17000,< 1 hour
+D-0159,L-00760,Magnolia Realty Group,Brokerage,Partner referral,Sam Becker,2026-07-20,Closed lost,2026-09-01,12000,1-24 hours
+D-0160,L-00764,Westgate Living,Brokerage,Trade show,Lena Novak,2026-07-21,Closed won,2026-08-10,12300,< 1 hour
+D-0161,L-00765,Harbor Point Realty,Property Management,Website demo request,Priya Nair,2026-07-26,Closed won,2026-10-08,29300,< 1 hour
+D-0162,L-00768,Riverstone Properties,Brokerage,Website demo request,Priya Nair,2026-07-26,Closed won,2026-09-29,25700,< 1 hour
+D-0163,L-00781,Sunbelt Property Management,Property Management,Inbound email,Lena Novak,2026-07-27,Closed won,2026-09-13,43900,< 1 hour
+D-0164,L-00784,Summit Apartments,Property Management,Trade show,Lena Novak,2026-07-26,Closed won,2026-09-04,16900,< 1 hour
+D-0165,L-00792,Summit Homes,Multifamily Owner,Website demo request,Maya Chen,2026-07-27,Closed won,2026-09-19,109300,< 1 hour
+D-0166,L-00794,Harbor Point Real Estate,Property Management,Trade show,Priya Nair,2026-07-31,Closed won,2026-08-22,43800,< 1 hour
+D-0167,L-00799,Highland Homes,Brokerage,Paid search,Priya Nair,2026-07-30,Closed lost,2026-09-27,21200,< 1 hour
+D-0168,L-00805,Coral Homes,Brokerage,Website demo request,Maya Chen,2026-08-03,Closed lost,2026-09-27,28900,< 1 hour
+D-0169,L-00806,Cypress Realty,Commercial Real Estate,Partner referral,Sam Becker,2026-07-30,Closed won,2026-09-01,135800,< 1 hour
+D-0170,L-00818,Coral Realty Group,Property Management,Website demo request,Daniel Ortiz,2026-08-05,Closed lost,2026-09-16,35800,< 1 hour
+D-0171,L-00821,Highland Apartments,Property Management,Paid search,Maya Chen,2026-08-02,Closed won,2026-09-13,24300,< 1 hour
+D-0172,L-00825,Cypress Commercial,Brokerage,Trade show,Maya Chen,2026-08-04,Closed lost,2026-10-06,13000,< 1 hour
+D-0173,L-00830,Palmetto Homes,Brokerage,Trade show,Lena Novak,2026-08-11,Closed lost,2026-10-01,8400,1-24 hours
+D-0174,L-00834,Summit Property Management,Property Management,Website demo request,Jordan Lee,2026-08-12,Closed lost,2026-09-18,40300,1-24 hours
+D-0175,L-00835,Summit Commercial,Property Management,Partner referral,Lena Novak,2026-08-06,Closed lost,2026-10-05,34100,< 1 hour
+D-0176,L-00836,Sunbelt Homes,Property Management,Paid search,Lena Novak,2026-08-08,Closed lost,2026-09-20,15200,< 1 hour
+D-0177,L-00838,Gulfshore Residential,Brokerage,Trade show,Sam Becker,2026-08-09,Closed lost,2026-10-13,31900,1-24 hours
+D-0178,L-00842,Westgate Residential,Property Management,Trade show,Daniel Ortiz,2026-08-07,Closed lost,2026-09-07,31000,1-24 hours
+D-0179,L-00844,Gulfshore Living,Brokerage,Website demo request,Priya Nair,2026-08-07,Closed lost,2026-10-03,20600,< 1 hour
+D-0180,L-00850,Lakeside Apartments,Brokerage,Partner referral,Maya Chen,2026-08-12,Closed lost,2026-09-16,12700,< 1 hour
+D-0181,L-00857,Gulfshore Real Estate,Multifamily Owner,Trade show,Jordan Lee,2026-08-19,Negotiation,,100100,> 24 hours
+D-0182,L-00861,Stonebridge Homes,Property Management,Inbound email,Lena Novak,2026-08-14,Closed lost,2026-10-05,33500,1-24 hours
+D-0183,L-00862,Lakeside Living,Property Management,Inbound email,Daniel Ortiz,2026-08-20,Closed won,2026-10-10,42800,1-24 hours
+D-0184,L-00863,Magnolia Residential,Brokerage,Trade show,Sam Becker,2026-08-16,Closed lost,2026-10-24,18500,1-24 hours
+D-0185,L-00866,Pinecrest Properties,Brokerage,Website demo request,Daniel Ortiz,2026-08-19,Closed lost,2026-10-13,18700,< 1 hour
+D-0186,L-00869,Bayview Living,Commercial Real Estate,Paid search,Lena Novak,2026-08-22,Closed lost,2026-10-29,111600,< 1 hour
+D-0187,L-00871,Summit Partners,Property Management,Website demo request,Daniel Ortiz,2026-08-20,Closed won,2026-10-30,43900,< 1 hour
+D-0188,L-00877,Pinecrest Properties,Commercial Real Estate,Inbound email,Daniel Ortiz,2026-08-22,Proposal,,56100,< 1 hour
+D-0189,L-00883,Lakeside Properties,Property Management,Paid search,Daniel Ortiz,2026-08-22,Closed lost,2026-10-21,38500,1-24 hours
+D-0190,L-00884,Harbor Point Apartments,Property Management,Partner referral,Maya Chen,2026-08-19,Closed won,2026-09-12,39500,< 1 hour
+D-0191,L-00891,Pinecrest Realty Group,Property Management,Paid search,Maya Chen,2026-08-27,Negotiation,,17400,< 1 hour
+D-0192,L-00893,Magnolia Estates,Brokerage,Website demo request,Lena Novak,2026-08-28,Discovery,,21900,< 1 hour
+D-0193,L-00894,Riverstone Estates,Commercial Real Estate,Website demo request,Sam Becker,2026-08-23,Closed lost,2026-10-28,67400,< 1 hour
+D-0194,L-00900,Summit Estates,Multifamily Owner,Trade show,Lena Novak,2026-08-24,Closed won,2026-10-14,106800,< 1 hour
+D-0195,L-00903,Gulfshore Realty,Brokerage,Partner referral,Lena Novak,2026-08-28,Closed lost,2026-09-18,34300,< 1 hour
+D-0196,L-00907,Lakeside Commercial,Commercial Real Estate,Trade show,Maya Chen,2026-08-23,Closed won,2026-09-17,66000,< 1 hour
+D-0197,L-00908,Magnolia Living,Property Management,Trade show,Priya Nair,2026-08-25,Closed lost,2026-09-23,47900,1-24 hours
+D-0198,L-00909,Harbor Point Homes,Multifamily Owner,Paid search,Daniel Ortiz,2026-09-01,Closed lost,2026-10-26,84300,< 1 hour
+D-0199,L-00913,Pinecrest Living,Brokerage,Paid search,Maya Chen,2026-08-27,Closed won,2026-10-29,10100,< 1 hour
+D-0200,L-00915,Oakridge Estates,Brokerage,Website demo request,Sam Becker,2026-09-04,Discovery,,11900,< 1 hour
+D-0201,L-00917,Cypress Residential,Property Management,Website demo request,Priya Nair,2026-08-27,Closed lost,2026-10-14,34300,< 1 hour
+D-0202,L-00919,Pinecrest Realty,Brokerage,Trade show,Maya Chen,2026-08-28,Closed lost,2026-10-10,27700,< 1 hour
+D-0203,L-00925,Harbor Point Properties,Property Management,Trade show,Jordan Lee,2026-09-02,Closed lost,2026-10-14,24300,1-24 hours
+D-0204,L-00927,Sunbelt Properties,Property Management,Website demo request,Lena Novak,2026-09-02,Closed lost,2026-10-16,23600,< 1 hour
+D-0205,L-00932,Oakridge Partners,Brokerage,Website demo request,Lena Novak,2026-09-01,Closed lost,2026-10-04,33200,< 1 hour
+D-0206,L-00938,Pinecrest Residential,Property Management,Inbound email,Priya Nair,2026-09-03,Closed lost,2026-10-09,37500,1-24 hours
+D-0207,L-00954,Magnolia Realty,Brokerage,Website demo request,Lena Novak,2026-09-04,Closed lost,2026-09-24,31700,1-24 hours
+D-0208,L-00955,Palmetto Residential,Brokerage,Inbound email,Lena Novak,2026-09-05,Closed lost,2026-09-30,14100,< 1 hour
+D-0209,L-00957,Cypress Estates,Brokerage,Website demo request,Maya Chen,2026-09-05,Closed lost,2026-10-06,14200,< 1 hour
+D-0210,L-00959,Coral Properties,Property Management,Website demo request,Sam Becker,2026-09-06,Proposal,,32900,1-24 hours
+D-0211,L-00961,Westgate Commercial,Brokerage,Partner referral,Priya Nair,2026-09-07,Closed won,2026-10-17,33800,< 1 hour
+D-0212,L-00963,Highland Residential,Property Management,Website demo request,Sam Becker,2026-09-05,Discovery,,32200,< 1 hour
+D-0213,L-00967,Riverstone Estates,Brokerage,Trade show,Sam Becker,2026-09-08,Closed won,2026-10-13,23500,1-24 hours
+D-0214,L-00971,Westgate Real Estate,Multifamily Owner,Website demo request,Daniel Ortiz,2026-09-15,Closed won,2026-10-25,114700,< 1 hour
+D-0215,L-00976,Pinecrest Real Estate,Brokerage,Paid search,Jordan Lee,2026-09-12,Closed won,2026-10-15,21000,< 1 hour
+D-0216,L-00977,Cypress Apartments,Multifamily Owner,Inbound email,Jordan Lee,2026-09-16,Proposal,,45600,< 1 hour
+D-0217,L-00978,Cypress Residential,Brokerage,Website demo request,Jordan Lee,2026-09-14,Negotiation,,35300,< 1 hour
+D-0218,L-00981,Oakridge Apartments,Brokerage,Trade show,Priya Nair,2026-09-14,Proposal,,21900,< 1 hour
+D-0219,L-00986,Oakridge Realty Group,Commercial Real Estate,Trade show,Jordan Lee,2026-09-20,Proposal,,88100,< 1 hour
+D-0220,L-00992,Bayview Estates,Brokerage,Website demo request,Lena Novak,2026-09-15,Closed lost,2026-10-30,32800,1-24 hours
+D-0221,L-00993,Riverstone Living,Commercial Real Estate,Partner referral,Maya Chen,2026-09-21,Proposal,,86900,< 1 hour
+D-0222,L-01000,Palmetto Property Management,Multifamily Owner,Website demo request,Sam Becker,2026-09-25,Closed lost,2026-10-16,103800,< 1 hour
+D-0223,L-01008,Riverstone Commercial,Brokerage,Trade show,Maya Chen,2026-09-23,Negotiation,,17900,1-24 hours
+D-0224,L-01011,Palmetto Estates,Property Management,Paid search,Jordan Lee,2026-09-23,Proposal,,47600,< 1 hour
+D-0225,L-01013,Westgate Real Estate,Brokerage,Website demo request,Jordan Lee,2026-09-19,Closed lost,2026-10-21,10200,1-24 hours
+D-0226,L-01017,Coral Homes,Multifamily Owner,Partner referral,Sam Becker,2026-09-21,Closed won,2026-10-28,58900,< 1 hour
+D-0227,L-01020,Magnolia Commercial,Multifamily Owner,Partner referral,Sam Becker,2026-09-29,Negotiation,,33200,< 1 hour
+D-0228,L-01031,Sunbelt Commercial,Multifamily Owner,Paid search,Lena Novak,2026-09-24,Proposal,,59800,< 1 hour
+D-0229,L-01033,Highland Realty,Brokerage,Paid search,Sam Becker,2026-09-27,Discovery,,18200,< 1 hour
+D-0230,L-01036,Sunbelt Properties,Multifamily Owner,Website demo request,Lena Novak,2026-09-28,Discovery,,84800,< 1 hour
+D-0231,L-01057,Cypress Real Estate,Property Management,Inbound email,Lena Novak,2026-10-05,Discovery,,19600,< 1 hour
+D-0232,L-01059,Stonebridge Residential,Property Management,Inbound email,Lena Novak,2026-10-06,Proposal,,18400,< 1 hour
+D-0233,L-01064,Pinecrest Partners,Brokerage,Paid search,Priya Nair,2026-10-02,Proposal,,18300,> 24 hours
+D-0234,L-01066,Riverstone Commercial,Brokerage,Website demo request,Maya Chen,2026-10-06,Proposal,,19100,< 1 hour
+D-0235,L-01069,Bayview Realty,Brokerage,Website demo request,Sam Becker,2026-10-12,Proposal,,8100,< 1 hour
+D-0236,L-01073,Magnolia Property Management,Property Management,Website demo request,Lena Novak,2026-10-09,Discovery,,28400,< 1 hour
+D-0237,L-01074,Summit Apartments,Property Management,Partner referral,Maya Chen,2026-10-08,Negotiation,,21600,1-24 hours
+D-0238,L-01075,Westgate Apartments,Property Management,Inbound email,Lena Novak,2026-10-09,Proposal,,44100,< 1 hour
+D-0239,L-01087,Lakeside Residential,Brokerage,Trade show,Lena Novak,2026-10-10,Discovery,,14400,1-24 hours
+D-0240,L-01089,Bayview Property Management,Property Management,Paid search,Jordan Lee,2026-10-14,Discovery,,27000,1-24 hours
+D-0241,L-01096,Summit Living,Multifamily Owner,Inbound email,Daniel Ortiz,2026-10-17,Discovery,,114900,1-24 hours
+D-0242,L-01098,Westgate Living,Brokerage,Paid search,Maya Chen,2026-10-15,Discovery,,23300,1-24 hours
+D-0243,L-01099,Stonebridge Property Management,Property Management,Website demo request,Priya Nair,2026-10-18,Proposal,,26900,< 1 hour
+D-0244,L-01108,Cypress Residential,Multifamily Owner,Paid search,Lena Novak,2026-10-18,Negotiation,,55500,< 1 hour
+D-0245,L-01120,Pinecrest Homes,Property Management,Website demo request,Priya Nair,2026-10-16,Negotiation,,31000,> 24 hours
+D-0246,L-01125,Cypress Realty Group,Brokerage,Inbound email,Maya Chen,2026-10-19,Discovery,,25000,< 1 hour
+D-0247,L-01126,Sunbelt Properties,Brokerage,Partner referral,Daniel Ortiz,2026-10-22,Discovery,,29700,< 1 hour
+D-0248,L-01132,Cypress Homes,Property Management,Partner referral,Jordan Lee,2026-10-23,Negotiation,,21400,1-24 hours
+D-0249,L-01135,Gulfshore Apartments,Property Management,Trade show,Jordan Lee,2026-10-22,Proposal,,25300,1-24 hours
+D-0250,L-01137,Coral Realty,Brokerage,Website demo request,Daniel Ortiz,2026-10-28,Proposal,,17700,1-24 hours
+D-0251,L-01138,Riverstone Realty Group,Property Management,Trade show,Maya Chen,2026-10-23,Negotiation,,41600,< 1 hour
+D-0252,L-01140,Gulfshore Estates,Commercial Real Estate,Inbound email,Daniel Ortiz,2026-10-30,Proposal,,97400,< 1 hour
+D-0253,L-01143,Westgate Partners,Property Management,Inbound email,Sam Becker,2026-10-26,Proposal,,13000,< 1 hour
+D-0254,L-01144,Palmetto Apartments,Commercial Real Estate,Inbound email,Sam Becker,2026-10-28,Discovery,,139000,1-24 hours
+D-0255,L-01148,Coral Realty Group,Property Management,Inbound email,Sam Becker,2026-10-23,Negotiation,,16200,< 1 hour
+D-0256,L-01151,Summit Property Management,Multifamily Owner,Partner referral,Sam Becker,2026-10-31,Negotiation,,53100,1-24 hours
+D-0257,L-01153,Westgate Property Management,Multifamily Owner,Partner referral,Sam Becker,2026-10-28,Proposal,,54500,1-24 hours
+D-0258,L-01157,Lakeside Apartments,Property Management,Website demo request,Maya Chen,2026-10-27,Negotiation,,39500,< 1 hour
+D-0259,L-01164,Sunbelt Realty Group,Property Management,Website demo request,Jordan Lee,2026-11-04,Negotiation,,37100,1-24 hours
+D-0260,L-01168,Lakeside Apartments,Brokerage,Partner referral,Daniel Ortiz,2026-11-02,Proposal,,16500,< 1 hour
+D-0261,L-01171,Stonebridge Apartments,Property Management,Website demo request,Jordan Lee,2026-11-07,Proposal,,16900,< 1 hour
+D-0262,L-01176,Cypress Property Management,Property Management,Website demo request,Maya Chen,2026-10-30,Negotiation,,29400,< 1 hour
+D-0263,L-01180,Harbor Point Homes,Property Management,Partner referral,Priya Nair,2026-11-07,Negotiation,,17400,1-24 hours
+D-0264,L-01182,Oakridge Living,Brokerage,Website demo request,Maya Chen,2026-11-05,Negotiation,,29700,< 1 hour
+D-0265,L-01183,Harbor Point Partners,Property Management,Inbound email,Lena Novak,2026-11-04,Discovery,,46100,< 1 hour

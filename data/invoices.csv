@@ -1,0 +1,68 @@
+invoice_id,crm_deal_id,customer,invoice_date,amount_usd
+INV-0001,D-0001,Bayview Residential,2026-03-14,13700
+INV-0002,D-0002,Gulfshore Realty,2026-04-01,17800.0
+INV-0003,D-0014,Stonebridge Homes,2026-02-28,52300
+INV-0004,D-0017,Highland Realty,2026-03-20,42200
+INV-0005,D-0018,Cypress Commercial,2026-03-19,22300
+INV-0006,D-0019,Highland Living,2026-03-09,32500
+INV-0007,D-0021,Oakridge Homes,2026-04-04,26100
+INV-0008,D-0024,Palmetto Properties,2026-05-14,27000
+INV-0009,D-0025,Oakridge Properties,2026-05-03,38900
+INV-0010,D-0030,Gulfshore Realty,2026-04-25,20700
+INV-0011,D-0045,Lakeside Estates,2026-05-18,9300
+INV-0012,D-0046,Summit Residential,2026-05-20,33700
+INV-0013,D-0047,Pinecrest Apartments,2026-05-06,8200
+INV-0014,D-0051,Stonebridge Living,2026-05-12,105900
+INV-0015,D-0061,Magnolia Real Estate,2026-06-28,20900
+INV-0016,D-0065,Lakeside Apartments,2026-07-01,13300
+INV-0017,D-0068,Sunbelt Homes,2026-06-22,26200
+INV-0018,D-0069,Pinecrest Properties,2026-06-15,37000.0
+INV-0019,D-0075,Coral Realty,2026-06-16,110000
+INV-0020,D-0078,Sunbelt Commercial,2026-06-09,20300
+INV-0021,D-0079,Sunbelt Apartments,2026-06-08,15700
+INV-0022,D-0080,Summit Property Management,2026-05-27,24300
+INV-0023,D-0081,Lakeside Property Management,2026-06-04,45700
+INV-0024,D-0083,Gulfshore Estates,2026-05-27,35900
+INV-0025,D-0086,Sunbelt Property Management,2026-07-25,8100
+INV-0026,D-0088,Summit Estates,2026-07-16,24300
+INV-0027,D-0094,Pinecrest Homes,2026-06-18,33200
+INV-0028,D-0099,Gulfshore Property Management,2026-07-13,17800
+INV-0029,D-0103,Coral Living,2026-07-02,31600
+INV-0030,D-0108,Stonebridge Residential,2026-07-22,9000
+INV-0031,D-0112,Oakridge Partners,2026-09-03,119700
+INV-0032,D-0113,Bayview Property Management,2026-08-10,15700
+INV-0033,D-0123,Riverstone Partners,2026-07-27,100200
+INV-0034,D-0128,Highland Apartments,2026-08-29,18300
+INV-0035,D-0131,Magnolia Realty,2026-09-21,49600
+INV-0036,D-0134,Westgate Living,2026-07-27,68000
+INV-0037,D-0138,Pinecrest Commercial,2026-09-29,30600
+INV-0038,D-0139,Stonebridge Property Management,2026-08-10,135400
+INV-0039,D-0141,Stonebridge Realty Group,2026-08-29,19500
+INV-0040,D-0143,Gulfshore Estates,2026-08-09,13600
+INV-0041,D-0144,Sunbelt Estates,2026-09-30,35400
+INV-0042,D-0146,Westgate Real Estate,2026-09-04,14000.0
+INV-0043,D-0148,Sunbelt Estates,2026-09-12,35000
+INV-0044,D-0152,Palmetto Partners,2026-08-26,9700.0
+INV-0045,D-0156,Westgate Estates,2026-08-29,102000
+INV-0046,D-0160,Westgate Living,2026-08-16,12300
+INV-0047,D-0161,Harbor Point Realty,2026-10-17,29300
+INV-0048,D-0162,Riverstone Properties,2026-10-05,25700
+INV-0049,D-0163,Sunbelt Property Management,2026-09-20,43900
+INV-0050,D-0164,Summit Apartments,2026-09-09,16900
+INV-0051,D-0165,Summit Homes,2026-09-23,98400.0
+INV-0052,D-0166,Harbor Point Real Estate,2026-09-05,43800
+INV-0053,D-0169,Cypress Realty,2026-09-02,135800
+INV-0054,D-0171,Highland Apartments,2026-09-18,24300
+INV-0055,D-0183,Lakeside Living,2026-10-12,42800
+INV-0056,D-0187,Summit Partners,2026-11-11,43900
+INV-0057,D-0190,Harbor Point Apartments,2026-09-25,39500
+INV-0058,D-0194,Summit Estates,2026-10-17,106800
+INV-0059,D-0196,Lakeside Commercial,2026-09-18,66000
+INV-0060,D-0199,Pinecrest Living,2026-11-01,10100
+INV-0061,D-0211,Westgate Commercial,2026-10-25,33800
+INV-0062,D-0213,Riverstone Estates,2026-10-14,23500
+INV-0063,D-0214,Westgate Real Estate,2026-11-01,114700
+INV-0064,D-0215,Pinecrest Real Estate,2026-10-17,21000
+INV-0065,,Pinecrest Homes,2026-05-15,46400
+INV-0066,,Magnolia Real Estate,2026-10-15,33200
+INV-0067,,Oakridge Property Management,2026-03-15,44000
